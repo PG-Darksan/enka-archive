@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>演歌大鑑 — ENKA ARCHIVE｜演歌の歴史・有名歌手47名・代表名曲75選＆音階ラボ</title>
+  <meta
+    name="description"
+    content="明治の自由民権「演説歌」から昭和の黄金期・平成・令和2026年まで、演歌140年の歴史年表、有名演歌歌手47名の名鑑、代表名曲75曲のEP盤アーカイブ＆ご当地日本地図、Web Audio体験型ヨナ抜き音階・こぶしラボ、演歌検定クイズまで網羅したWeb事典。"
+  />
+  <meta
+    name="keywords"
+    content="演歌,演歌の歴史,演歌歌手,有名曲,名曲一覧,美空ひばり,北島三郎,石川さゆり,五木ひろし,氷川きよし,ヨナ抜き音階,こぶし,ご当地演歌,昭和歌謡,アーカイブ"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="演歌大鑑 — ENKA ARCHIVE｜演歌の歴史・有名歌手・代表名曲アーカイブ" />
+  <meta
+    property="og:description"
+    content="明治から令和まで演歌140年の歩み、名歌手47名、名曲75曲＆ご当地マップ、音が鳴るヨナ抜き音階・こぶしラボを収録した演歌Web事典。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/enka-archive/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/enka-archive/assets/heritage-stage.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://pg-darksan.github.io/enka-archive/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Shippori+Mincho+B1:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=2" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "演歌大鑑 — ENKA ARCHIVE",
+      "url": "https://pg-darksan.github.io/enka-archive/",
+      "inLanguage": "ja",
+      "description": "明治の自由民権演歌から令和の現代まで、演歌の歴史・有名歌手・代表名曲・音楽理論を体系的に学べるWebアーカイブ。"
+    }
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("enka_archive_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       Site Header
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link" aria-label="演歌大鑑 トップへ">
+        <span class="brand-seal" aria-hidden="true">演</span>
+        <span class="brand-text">
+          <span class="brand-title">演歌大鑑</span>
+          <span class="brand-sub">ENKA ARCHIVE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#history" class="nav-link" id="nav-history-link">演歌の歴史</a>
+        <a href="#singers" class="nav-link" id="nav-singers-link">有名歌手名鑑</a>
+        <a href="#songs" class="nav-link" id="nav-songs-link">代表名曲アーカイブ</a>
+        <a href="#music-lab" class="nav-link" id="nav-lab-link">音階・こぶしラボ</a>
+        <a href="#quiz" class="nav-link" id="nav-quiz-link">演歌検定</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visitor-counter-section" class="header-counter" id="header-visitor-counter" title="サイト累計来客数を見る">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img src="./assets/hisator-logo.png" alt="" width="20" height="20" class="header-pr-logo" decoding="async" />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク表示を切替"
+        >
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="モバイルナビゲーション">
+        <a href="#history">演歌の歴史（明治〜令和）</a>
+        <a href="#singers">有名歌手名鑑（47名）</a>
+        <a href="#songs">代表名曲アーカイブ（75曲）</a>
+        <a href="#music-lab">音階・こぶし体験ラボ</a>
+        <a href="#quiz">演歌検定クイズ</a>
+        <a href="#visitor-counter-section">来客数カウンター</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <picture>
+          <source srcset="./assets/hero-washi.webp" type="image/webp" />
+          <img src="./assets/hero-washi.jpg" alt="" class="hero-bg-img hero-bg-img-light" fetchpriority="high" />
+        </picture>
+        <picture>
+          <source srcset="./assets/heritage-stage.webp" type="image/webp" />
+          <img src="./assets/heritage-stage.jpg" alt="" class="hero-bg-img hero-bg-img-dark" />
+        </picture>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-kicker">JAPANESE ENKA CULTURAL ARCHIVE · 1888–2026</span>
+          <h1 class="hero-title" id="hero-heading">
+            演歌大鑑
+            <span class="hero-title-sub">日本の心を紡ぐ百四十年の歴史・名歌手・名曲事典</span>
+          </h1>
+          <p class="hero-lead">
+            明治の自由民権運動から生まれた「演説歌」を原点に、古賀メロディ、戦後復興、昭和黄金期のカラオケ革命、平成のご当地演歌、そして令和の新世代まで。日本の風土と人情を歌い継ぐ演歌の全貌を、体系的な年表・歌手名鑑・名曲アーカイブ・体験型音階ラボで辿ります。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#history" class="btn btn-primary" id="hero-btn-history">演歌の歴史を辿る</a>
+            <a href="#singers" class="btn btn-secondary" id="hero-btn-singers">有名歌手47名を見る</a>
+            <a href="#songs" class="btn btn-secondary" id="hero-btn-songs">代表名曲75曲を探す</a>
+          </div>
+
+          <div class="hero-stats-strip">
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">7<small>時代</small></span>
+              <span class="hero-stat-label">1880年代〜2026年史</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">47<small>名</small></span>
+              <span class="hero-stat-label">レジェンド〜令和新鋭</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">75<small>曲</small></span>
+              <span class="hero-stat-label">名曲解説＆ご当地地図</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">5<small>音階</small></span>
+              <span class="hero-stat-label">音が鳴るこぶしラボ</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-ledger" aria-label="アーカイブ来館記録と案内">
+          <div class="ledger-head">
+            <span class="ledger-title">演歌大鑑・来館記録</span>
+            <span class="ledger-year">2026 EDITION</span>
+          </div>
+          <div class="ledger-counter-row">
+            <div class="ledger-metric">
+              <span class="ledger-metric-label">累計来客数</span>
+              <span class="ledger-metric-val tabular" id="hero-visitor-count">---</span>
+            </div>
+            <div class="ledger-metric">
+              <span class="ledger-metric-label">本日の来客 (JST)</span>
+              <span class="ledger-metric-val tabular" id="hero-today-count">---</span>
+            </div>
+          </div>
+          <div class="ledger-quick-links">
+            <a href="#songs" class="ledger-link" id="ledger-map-jump">
+              <span>ご当地演歌・日本地図で探す</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#music-lab" class="ledger-link" id="ledger-lab-jump">
+              <span>ヨナ抜き音階＆こぶしを聴く</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#quiz" class="ledger-link" id="ledger-quiz-jump">
+              <span>演歌検定クイズ（10問）に挑戦</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: History of Enka (7 Eras)
+         ==================================================================== -->
+    <section class="section" id="history" aria-labelledby="history-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 01 · HISTORY OF ENKA</span>
+            <h2 class="section-title" id="history-heading">演歌の歴史 — 明治の演説歌から令和の新世代へ</h2>
+            <p class="section-desc">
+              約140年にわたり姿を変えながら受け継がれてきた演歌の系譜を7つの時代で紐解きます。時代タブを切り替えると、当時の音楽メディア・主要トピック・代表的な歌手や名曲へ直接ジャンプできます。
+            </p>
+          </div>
+        </div>
+
+        <figure class="history-banner">
+          <picture>
+            <source srcset="./assets/heritage-stage.webp" type="image/webp" />
+            <img src="./assets/heritage-stage.jpg" alt="蓄音機・アナログレコード・三味線の撥が並ぶ演歌の歴史をイメージした静物アート" loading="lazy" decoding="async" />
+          </picture>
+          <figcaption class="history-banner-overlay">
+            <h3>街頭のヴァイオリンから、SP盤、カラオケ、そして配信時代へ</h3>
+            <p>
+              政治を風刺した明治の「演説歌」、ギターで日本の哀愁を刻んだ昭和初期の「古賀メロディ」、1960年代後半の「艶歌・怨歌」を経て、演歌は時代ごとのメディアとともに日本人の感情を映し続けてきました。
+            </p>
+          </figcaption>
+        </figure>
+
+        <div class="era-tabs" id="era-tabs" role="tablist" aria-label="演歌の時代区分"></div>
+
+        <article class="era-detail-card" id="era-detail-panel" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Sponsor Banner 1: HisatorNotebook PR
+         ==================================================================== -->
+    <aside class="sponsor-band" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-wrap">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img src="./assets/hisator-logo.png" alt="HisatorNotebook アプリアイコン" width="68" height="68" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+
+          <div>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+            <h3 class="sponsor-heading">マップもノートも動画も、1つに統合 — HisatorNotebook</h3>
+            <p class="sponsor-copy">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・Office / Markdown編集・広告非表示の集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携を一つにまとめた Windows / Android 向けオールインワン・ワークスペース。名曲レパートリーや時代系譜の整理、カラオケ練習動画の集中視聴にも活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体ミニマップ</li>
+              <li>広告なしの集中動画プレイヤー</li>
+              <li>2分割・4画面分割ワークスペース</li>
+              <li>PDF / Office / Markdown 直接編集</li>
+              <li>3大AI ＆ 3大 AI CLI 統合</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 2: Famous Enka Singers Directory
+         ==================================================================== -->
+    <section class="section section-alt" id="singers" aria-labelledby="singers-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 02 · HALL OF FAME SINGERS</span>
+            <h2 class="section-title" id="singers-heading">有名演歌歌手名鑑（全47名）</h2>
+            <p class="section-desc">
+              戦後歌謡の礎を築いたレジェンドから昭和黄金期の大御所、平成の実力派、令和の新世代スターまで47名を収録。カードをクリックすると、声質・歌唱スタイル・経歴・受賞歴・代表曲の詳細プロフィールが開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-panel" aria-label="歌手フィルター">
+          <div class="filter-top-row">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="singer-search-input" class="sr-only">歌手名・出身地・異名・代表曲で検索</label>
+              <input
+                type="search"
+                id="singer-search-input"
+                class="search-input"
+                placeholder="歌手名・読み・出身県・異名・代表曲で検索（例：石川、北海道、浪曲）"
+              />
+            </div>
+
+            <label for="singer-gender-select" class="sr-only">性別区分</label>
+            <select id="singer-gender-select" class="select-control">
+              <option value="all">男女すべて</option>
+              <option value="male">男性歌手</option>
+              <option value="female">女性歌手</option>
+            </select>
+
+            <label for="singer-sort-select" class="sr-only">並び替え</label>
+            <select id="singer-sort-select" class="select-control">
+              <option value="debut-asc">デビュー年が古い順</option>
+              <option value="debut-desc">デビュー年が新しい順</option>
+              <option value="kana">五十音順</option>
+            </select>
+          </div>
+
+          <div class="filter-chips-row" style="margin-bottom: 10px;">
+            <span class="filter-group-label">時代：</span>
+            <button type="button" class="filter-pill is-active" data-singer-era="all">すべて</button>
+            <button type="button" class="filter-pill" data-singer-era="legend">礎・レジェンド</button>
+            <button type="button" class="filter-pill" data-singer-era="showa-golden">昭和黄金期</button>
+            <button type="button" class="filter-pill" data-singer-era="showa-heisei">昭和後期〜平成</button>
+            <button type="button" class="filter-pill" data-singer-era="reiwa-modern">平成〜令和・新世代</button>
+          </div>
+
+          <div class="filter-chips-row">
+            <span class="filter-group-label">系統：</span>
+            <button type="button" class="filter-pill is-active" data-singer-style="all">すべて</button>
+            <button type="button" class="filter-pill" data-singer-style="odo">王道・ど演歌</button>
+            <button type="button" class="filter-pill" data-singer-style="onna">女唄・情念</button>
+            <button type="button" class="filter-pill" data-singer-style="bokyo">望郷・民謡</button>
+            <button type="button" class="filter-pill" data-singer-style="mood">ムード・艶歌</button>
+            <button type="button" class="filter-pill" data-singer-style="gotochi">ご当地・旅情</button>
+            <button type="button" class="filter-pill" data-singer-style="crossover">クロスオーバー・新世代</button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <div class="results-count" id="singers-result-count">表示中：<strong>47</strong> / 47名</div>
+          <button type="button" class="btn btn-ghost btn-sm" id="singer-filter-reset">条件をリセット</button>
+        </div>
+
+        <div class="singers-grid" id="singers-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Classic Enka Songs Archive & Regional Map
+         ==================================================================== -->
+    <section class="section" id="songs" aria-labelledby="songs-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 03 · CLASSIC SONGS ARCHIVE</span>
+            <h2 class="section-title" id="songs-heading">演歌の代表名曲アーカイブ（全75曲）</h2>
+            <p class="section-desc">
+              1888年『オッペケペー節』から昭和・平成のミリオンセラー、2026年の話題曲まで75曲をEPレコード盤カードで収録。「ご当地マップ」を開けば、日本各地の舞台から名曲を旅できます。
+            </p>
+          </div>
+
+          <div class="view-switch" role="group" aria-label="表示切替">
+            <button type="button" class="view-switch-btn is-active" id="songs-view-list-btn">レコード一覧</button>
+            <button type="button" class="view-switch-btn" id="songs-view-map-btn">ご当地マップで探す</button>
+          </div>
+        </div>
+
+        <!-- Interactive Regional Map Panel (togglable) -->
+        <div class="region-map-panel" id="region-map-panel" hidden>
+          <div class="japan-svg-wrap">
+            <svg viewBox="0 0 420 420" class="japan-map-svg" role="img" aria-label="日本地方別・ご当地演歌マップ">
+              <!-- Sea backdrop -->
+              <rect x="6" y="6" width="408" height="408" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.08" stroke-dasharray="4 4"></rect>
+
+              <!-- Hokkaido -->
+              <path
+                class="map-region-shape"
+                data-map-region="hokkaido"
+                d="M272,22 L348,18 L384,54 L362,92 L308,94 L290,114 L264,102 L272,62 Z"
+              ></path>
+              <text x="322" y="62" text-anchor="middle" class="map-region-label" data-map-label="hokkaido">北海道</text>
+
+              <!-- Tohoku -->
+              <path
+                class="map-region-shape"
+                data-map-region="tohoku"
+                d="M276,120 L318,120 L328,176 L310,214 L268,210 L264,158 Z"
+              ></path>
+              <text x="294" y="172" text-anchor="middle" class="map-region-label" data-map-label="tohoku">東北</text>
+
+              <!-- Kanto -->
+              <path
+                class="map-region-shape"
+                data-map-region="kanto"
+                d="M268,216 L312,218 L314,268 L286,282 L262,268 Z"
+              ></path>
+              <text x="288" y="252" text-anchor="middle" class="map-region-label" data-map-label="kanto">関東</text>
+
+              <!-- Chubu -->
+              <path
+                class="map-region-shape"
+                data-map-region="chubu"
+                d="M208,214 L264,214 L260,278 L230,292 L202,272 L198,238 Z"
+              ></path>
+              <text x="232" y="256" text-anchor="middle" class="map-region-label" data-map-label="chubu">中部</text>
+
+              <!-- Kinki -->
+              <path
+                class="map-region-shape"
+                data-map-region="kinki"
+                d="M164,244 L202,244 L204,296 L176,306 L158,284 Z"
+              ></path>
+              <text x="182" y="276" text-anchor="middle" class="map-region-label" data-map-label="kinki">近畿</text>
+
+              <!-- Chugoku & Shikoku -->
+              <path
+                class="map-region-shape"
+                data-map-region="chugoku"
+                d="M96,246 L160,246 L156,284 L126,286 L94,274 Z M108,292 L162,292 L156,324 L112,320 Z"
+              ></path>
+              <text x="132" y="270" text-anchor="middle" class="map-region-label" data-map-label="chugoku">中国</text>
+              <text x="136" y="311" text-anchor="middle" class="map-region-label" data-map-label="chugoku">四国</text>
+
+              <!-- Kyushu -->
+              <path
+                class="map-region-shape"
+                data-map-region="kyushu"
+                d="M44,282 L90,282 L94,344 L66,368 L44,342 Z"
+              ></path>
+              <text x="68" y="326" text-anchor="middle" class="map-region-label" data-map-label="kyushu">九州</text>
+
+              <!-- Sea / Strait pill on Japan Sea side -->
+              <rect
+                x="44"
+                y="148"
+                width="118"
+                height="42"
+                rx="8"
+                class="map-region-shape"
+                data-map-region="sea"
+              ></rect>
+              <text x="103" y="173" text-anchor="middle" class="map-region-label" data-map-label="sea">海原・海峡</text>
+
+              <!-- Nationwide pill -->
+              <rect
+                x="234"
+                y="340"
+                width="148"
+                height="44"
+                rx="8"
+                class="map-region-shape"
+                data-map-region="nationwide"
+              ></rect>
+              <text x="308" y="366" text-anchor="middle" class="map-region-label" data-map-label="nationwide">全国・普遍の情景</text>
+            </svg>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.18rem; margin-bottom: 6px;">舞台の地方を選んで名曲を絞り込む</h3>
+            <p style="font-size: 0.86rem; color: var(--ink-secondary); margin-bottom: 14px;">
+              地図上の地方または下の地域タイルをクリックすると、その土地・情景にまつわる演歌名曲が表示されます。もう一度クリックすると全地域に戻ります。
+            </p>
+            <div class="region-list-grid" id="region-tile-grid"></div>
+          </div>
+        </div>
+
+        <div class="filter-panel" aria-label="名曲フィルター">
+          <div class="filter-top-row">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="song-search-input" class="sr-only">曲名・歌手・作詞家・作曲家・地名で検索</label>
+              <input
+                type="search"
+                id="song-search-input"
+                class="search-input"
+                placeholder="曲名・歌手・作詞家・作曲家・地名で検索（例：津軽、阿久悠、酒、レコード大賞）"
+              />
+            </div>
+
+            <label for="song-region-select" class="sr-only">舞台・地方で絞り込み</label>
+            <select id="song-region-select" class="select-control">
+              <option value="all">すべての舞台・地方</option>
+              <option value="hokkaido">北海道</option>
+              <option value="tohoku">東北</option>
+              <option value="kanto">関東</option>
+              <option value="chubu">中部・東海・北陸</option>
+              <option value="kinki">近畿</option>
+              <option value="chugoku">中国・四国</option>
+              <option value="kyushu">九州</option>
+              <option value="sea">海原・海峡</option>
+              <option value="nationwide">全国・普遍の情景</option>
+            </select>
+
+            <label for="song-sort-select" class="sr-only">名曲並び替え</label>
+            <select id="song-sort-select" class="select-control">
+              <option value="year-asc">発表年が古い順</option>
+              <option value="year-desc">発表年が新しい順</option>
+              <option value="title">曲名順</option>
+            </select>
+          </div>
+
+          <div class="filter-chips-row" style="margin-bottom: 10px;">
+            <span class="filter-group-label">年代：</span>
+            <button type="button" class="filter-pill is-active" data-song-decade="all">すべて</button>
+            <button type="button" class="filter-pill" data-song-decade="pre1960">戦前〜1950年代</button>
+            <button type="button" class="filter-pill" data-song-decade="1960s">1960年代</button>
+            <button type="button" class="filter-pill" data-song-decade="1970s">1970年代</button>
+            <button type="button" class="filter-pill" data-song-decade="1980s">1980年代</button>
+            <button type="button" class="filter-pill" data-song-decade="1990s">1990年代</button>
+            <button type="button" class="filter-pill" data-song-decade="2000s">2000年代〜令和</button>
+          </div>
+
+          <div class="filter-chips-row">
+            <span class="filter-group-label">テーマ：</span>
+            <button type="button" class="filter-pill is-active" data-song-theme="all">すべて</button>
+            <button type="button" class="filter-pill" data-song-theme="sea">海・港・海峡</button>
+            <button type="button" class="filter-pill" data-song-theme="sake">酒・夜・盛り場</button>
+            <button type="button" class="filter-pill" data-song-theme="bokyo">望郷・故郷</button>
+            <button type="button" class="filter-pill" data-song-theme="onna">女心・情念</button>
+            <button type="button" class="filter-pill" data-song-theme="life">人生・男気・応援</button>
+            <button type="button" class="filter-pill" data-song-theme="travel">旅情・ご当地</button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <div class="results-count" id="songs-result-count">表示中：<strong>75</strong> / 75曲</div>
+          <button type="button" class="btn btn-ghost btn-sm" id="song-filter-reset">条件をリセット</button>
+        </div>
+
+        <div class="songs-grid" id="songs-grid"></div>
+
+        <!-- Legendary Songwriters & Composers -->
+        <div class="creators-block" aria-labelledby="creators-heading">
+          <span class="section-kicker">MASTER SONGWRITERS &amp; COMPOSERS</span>
+          <h3 class="section-title" id="creators-heading" style="font-size: 1.5rem;">名曲を創り上げた作詞家・作曲家の巨匠たち</h3>
+          <p class="section-desc">
+            演歌の魅力は、名歌手と名作家による「言葉と旋律の化学反応」にあります。演歌史を形づくった12名の巨匠を紹介します。
+          </p>
+          <div class="creators-grid" id="creators-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Enka Musicology & Interactive Kobushi Lab
+         ==================================================================== -->
+    <section class="section section-alt" id="music-lab" aria-labelledby="lab-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 04 · INTERACTIVE ENKA MUSICOLOGY LAB</span>
+            <h2 class="section-title" id="lab-heading">演歌の音階・こぶし体験ラボ</h2>
+            <p class="section-desc">
+              「なぜ演歌は一瞬で日本らしく切なく聴こえるのか？」——ヨナ抜き短音階・都節音階などの五音音階と、「こぶし」「うなり（ビブラート）」をブラウザ上で実際に鳴らして体感できる体験型音楽ラボです。
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-scale-tabs" id="lab-scale-tabs" role="group" aria-label="音階切替"></div>
+
+          <div class="lab-workspace">
+            <div>
+              <div class="lab-scale-info">
+                <h3 id="lab-scale-title">ヨナ抜き短音階</h3>
+                <div class="lab-scale-formula" id="lab-scale-formula">ラ・シ・ド・ミ・ファ</div>
+                <p class="lab-scale-desc" id="lab-scale-desc"></p>
+              </div>
+
+              <div class="lab-keyboard" id="lab-keyboard" aria-label="音階演奏鍵盤"></div>
+
+              <div class="lab-wave-box">
+                <canvas id="lab-wave-canvas" class="lab-wave-canvas" aria-label="リアルタイム音声波形ビジュアライザー"></canvas>
+                <p class="lab-play-status" id="lab-play-status">鍵盤を押すか、演歌フレーズを試奏して音階とこぶしを体験できます</p>
+              </div>
+            </div>
+
+            <div class="lab-controls">
+              <div class="lab-control-row">
+                <label class="toggle-switch" for="lab-kobushi-toggle">
+                  <input type="checkbox" id="lab-kobushi-toggle" checked />
+                  <span><strong>こぶし（小節）装飾</strong> を有効にする</span>
+                </label>
+                <span style="font-size: 0.78rem; color: var(--ink-muted);">
+                  ONにすると音の入りに「しゃくり」と素早い上下の音程揺れを付加します。
+                </span>
+              </div>
+
+              <div class="lab-control-row">
+                <div class="lab-control-label">
+                  <label for="lab-vibrato-slider">うなり／ビブラート深さ</label>
+                  <span class="tabular" id="lab-vibrato-val">60%</span>
+                </div>
+                <input type="range" id="lab-vibrato-slider" class="range-slider" min="0" max="100" value="60" />
+              </div>
+
+              <div class="lab-control-row">
+                <label class="lab-control-label" for="lab-voice-select">音色（楽器・歌唱イメージ）</label>
+                <select id="lab-voice-select" class="select-control">
+                  <option value="vocal">演歌ボーカル風リード（こぶし最適）</option>
+                  <option value="shakuhachi">尺八・笛風</option>
+                  <option value="shamisen">三味線・撥弦風</option>
+                </select>
+              </div>
+
+              <div class="lab-control-row">
+                <span class="lab-control-label">オリジナル演歌モチーフ自動試奏</span>
+                <div class="lab-motif-list">
+                  <button type="button" class="motif-btn" id="motif-btn-kaikyo" data-motif="kaikyo">
+                    <span>♪ 海峡哀歌モチーフ（ヨナ抜き短音階）</span>
+                    <span aria-hidden="true">▶</span>
+                  </button>
+                  <button type="button" class="motif-btn" id="motif-btn-bokyo" data-motif="bokyo">
+                    <span>♪ 北国望郷モチーフ（ヨナ抜き長音階）</span>
+                    <span aria-hidden="true">▶</span>
+                  </button>
+                  <button type="button" class="motif-btn" id="motif-btn-toge" data-motif="toge">
+                    <span>♪ 峠の情念モチーフ（都節音階）</span>
+                    <span aria-hidden="true">▶</span>
+                  </button>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="lab-stop-btn" style="margin-top: 4px;">演奏を停止</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="font-size: 1.32rem; margin-bottom: 14px;">演歌の音楽・文化用語ミニ辞典</h3>
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 5: Enka Knowledge Quiz
+         ==================================================================== -->
+    <section class="section" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header" style="justify-content: center; text-align: center;">
+          <div>
+            <span class="section-kicker">SECTION 05 · ENKA CERTIFICATION QUIZ</span>
+            <h2 class="section-title" id="quiz-heading">演歌検定クイズ</h2>
+            <p class="section-desc" style="margin-inline: auto;">
+              演歌の歴史・名歌手・名曲・音階の知識から毎回ランダムに10問を出題します。全問終了すると成績に応じた演歌称号を授与します。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-box" id="quiz-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Section 6: Visitor Counter & Footer (with HisatorNotebook PR Card)
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-panel-head">
+            <h2 class="counter-panel-title" id="counter-heading">来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-status-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中…</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-card">
+              <span class="counter-card-label">累計来客数</span>
+              <span class="counter-card-val tabular" id="footer-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">本日の来客 (JST)</span>
+              <span class="counter-card-val tabular" id="today-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">あなたの訪問回数</span>
+              <span class="counter-card-val tabular" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="counter-note">
+            同一ブラウザセッション内の再読み込みによる重複カウントを自動で防止し、日本標準時（JST）で日別来客数を集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook ロゴ"
+                width="52"
+                height="52"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・ノート・PDF書込・広告なしの集中動画プレイヤー・3大AI＆3大 AI CLI 連携を1つに統合した Windows / Android 向けワークスペースアプリ。調べものや学習の整理を快適に。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="rights-note" id="rights-policy">
+        <strong>著作権・肖像権への配慮について：</strong>
+        本サイト「演歌大鑑」は演歌文化の記録・学習を目的とした非公式アーカイブです。実在歌手の顔写真やジャケット画像、楽曲の歌詞全文・音源の無断転載は一切行わず、オリジナル解説・タイポグラフィ紋章・Web Audio による自作学習用音階シミュレーション、および公式YouTube検索リンクで構成しています。掲載情報（生没年・受賞歴等）は2026年12月時点の公開資料に基づき細心の注意を払って記載しています。
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 演歌大鑑 — ENKA ARCHIVE.</p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#history">演歌の歴史</a>
+          <a href="#singers">有名歌手名鑑</a>
+          <a href="#songs">代表名曲</a>
+          <a href="#music-lab">音階ラボ</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Singer & Song Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" id="detail-modal-dialog">
+      <div class="modal-header">
+        <div class="modal-head-group" id="modal-head-content"></div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="モーダルを閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./lab.js?v=1"></script>
+  <script src="./counter.js?v=1"></script>
+  <script src="./app.js?v=2"></script>
+</body>
+</html>
