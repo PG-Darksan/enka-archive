@@ -2,7 +2,7 @@
 
 明治の自由民権運動における「演説歌」の誕生から、昭和の黄金期・平成・令和（2026年）まで、日本の演歌140年の歴史・有名歌手・代表名曲・音楽理論を体系的に学べる静的Webアーカイブサイトです。
 
-- **公開サイト（GitHub Pages）**: https://pg-darksan.github.io/enka-archive/
+- **公開サイト（GitHub Pages）**: https://enka-archive.hisator-notebook.com/
 
 ## 主な機能
 
