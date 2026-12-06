@@ -504,7 +504,7 @@
       if (!list.length) {
         gridEl.innerHTML = `
           <div class="empty-state">
-            条件に一致する演歌歌手が見つかりませんでした。検索語やフィルター条件を緩和してください。
+            条件に一致する演歌歌手がいない。検索語やフィルター条件をゆるめる
           </div>
         `;
         return;
@@ -731,7 +731,7 @@
       if (!list.length) {
         gridEl.innerHTML = `
           <div class="empty-state">
-            条件に一致する演歌名曲が見つかりませんでした。検索条件をリセットしてお試しください。
+            条件に一致する演歌名曲がない。検索条件をリセットする
           </div>
         `;
         return;
@@ -882,11 +882,11 @@
     }
 
     function getRank(s) {
-      if (s === 10) return { title: "演歌大師匠（皆伝）", msg: "明治から令和まで演歌の魂を知り尽くした完璧な見識です！" };
-      if (s >= 8) return { title: "演歌大御所", msg: "歴史・名歌手・音楽理論まで深い教養をお持ちです。" };
-      if (s >= 6) return { title: "名曲通（真打）", msg: "名曲と歌手の繋がりをしっかり押さえています。" };
-      if (s >= 4) return { title: "流しの一人前", msg: "定番の名曲はバッチリ。年表や音階ラボも巡ってみましょう。" };
-      return { title: "演歌見習い", msg: "ここから演歌の奥深い世界へ！名曲アーカイブをぜひ探索してください。" };
+      if (s === 10) return { title: "演歌大師匠（皆伝）", msg: "明治から令和まで演歌を知り尽くしている" };
+      if (s >= 8) return { title: "演歌大御所", msg: "歴史・名歌手・音楽理論に精通している" };
+      if (s >= 6) return { title: "名曲通（真打）", msg: "名曲と歌手の繋がりを押さえている" };
+      if (s >= 4) return { title: "流しの一人前", msg: "定番の名曲は習得済み。年表や音階ラボも確認" };
+      return { title: "演歌見習い", msg: "まずは名曲アーカイブから" };
     }
 
     function renderQuestion() {
