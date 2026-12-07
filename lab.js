@@ -205,7 +205,7 @@
       activeOscNodes = [];
       keyboardEl.querySelectorAll(".lab-key.is-active").forEach((k) => k.classList.remove("is-active"));
       motifBtns.forEach((b) => b.classList.remove("is-playing"));
-      if (statusText) statusText.textContent = "鍵盤を押すか、演歌フレーズを試奏して音階とこぶしを体験できます";
+      if (statusText) statusText.textContent = "鍵盤を押すか、演歌フレーズを試奏して音階とこぶしを体験できる";
     }
 
     function playNote(midi, durationSec, forceKobushi) {
